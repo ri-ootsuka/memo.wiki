@@ -12,9 +12,10 @@
 EC2、Lamda、S3とか
 
 ### プラットフォームサービス
-Dynamo、RDS、IoT、Cloudwatchとか
-
-
+Dynamo、RDS、IoT、Cloudwatchとか  
+  
+  
+  
 # AWSサービスの内容
 ## グローバルインフラストラクチャ
 - リージョン
