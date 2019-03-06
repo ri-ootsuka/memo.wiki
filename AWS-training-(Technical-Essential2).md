@@ -48,3 +48,10 @@ RDSのエンドポイントを指定しており、Rote53で名前解決され�
 インスタンスのスペックアップ  
 インスタンスを停止→変更→再起動  
 DBのスペックダウンは不可。
+
+### ラボ５
+AutoScaling
+- EC2
+- Application Autoscaling  
+Dymamo、Auroraとか
+
