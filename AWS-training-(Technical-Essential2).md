@@ -1,4 +1,4 @@
-ハンズオンサイト：https://amzn.to/tess2-lab
+ハンズオンサイト：http://amzn.to/tess2-lab
 
 ### EC2
 - 従量制
@@ -18,3 +18,6 @@ FW
 マネージドRDBMSサービス  
 バックアップ自動。冗長化自動。FO自動。  
 
+## ラボ１
+ Amazon EC2 とAmazon RDS で最小構成のブログサイトの構築
+1. 
